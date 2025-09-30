@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caitlyn's Restaurant</title>
+    <style>
+        body {
+            background-color: #FF7700; /* fixed valid color */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+        header {
+            margin-bottom: 30px;
+        }
+        footer {
+            margin-top: 40px;
+            font-weight: bold;
+            background: #eee;
+            color: black;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .card {
+            margin: 10px auto;
+            max-width: 500px;
+            background: #fff;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Restaurant Information</h1>
+    </header>
+
+    <div id="info" class="card"></div>
+
+    <footer>
+        &copy; 2023 Caitlyn's Restaurant. All rights reserved.
+    </footer>
+
+    <!-- ✅ Script placed at the end and wrapped for GitHub Pages -->
+    <script>
+        window.onload = function() {
+            let restaurant_name = "Caitlyn's Restaurant";
+            let owner_name = "Caitlyn C. Apostol";
+            let year_established = "2023";
+
+            document.getElementById("info").innerHTML = `
+                <h2>${restaurant_name}</h2>
+                <p><strong>Owner:</strong> ${owner_name}</p>
+                <p><strong>Established:</strong> ${year_established}</p>
+            `;
+        }
+    </script>
+</body>
+</html>

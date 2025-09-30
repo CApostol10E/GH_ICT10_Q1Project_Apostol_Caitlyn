@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordering Form - Caitlyn's Restaurant</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body {
+            background-color: #ffe5b4;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #b22222;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        form {
+            background: #fff8dc;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+        input, button {
+            margin: 8px;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #999;
+        }
+        button {
+            background: #b22222;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #8b1a1a;
+        }
+        #output {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #333;
+            background: #fafad2;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Homepage</a>
+        <a href="skills_test.html">Order</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1>Ordering Form</h1>
+
+    <form>
+        <h2>Order Menu</h2>
+        <input type="number" id="menu1" placeholder="Carbonara (150.55)"><br>
+        <input type="number" id="menu2" placeholder="Pizza (96.20)"><br>
+        <input type="number" id="menu3" placeholder="Water (74.50)"><br>
+        <input type="number" id="menu4" placeholder="Fried Chicken (67.76)"><br>
+        <input type="number" id="menu5" placeholder="Burger (58.29)"><br>
+        <input type="number" id="menu6" placeholder="Juice (48.52)"><br>
+
+        <h2>Customer Information</h2>
+        <input type="text" id="cust_name" placeholder="Enter your name"><br>
+        <input type="text" id="cust_phone" placeholder="Enter your phone number"><br>
+        <input type="email" id="cust_email" placeholder="Enter your email"><br>
+
+        <button type="button" py-click="ordering_form">Submit Order</button>
+    </form>
+
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
